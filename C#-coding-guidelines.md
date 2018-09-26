@@ -10,8 +10,7 @@
 
 ```csharp
 public class Foo 
-{
-    
+{    
     public string Name { get; set; }
 
     private int _counter;
