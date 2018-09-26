@@ -20,7 +20,7 @@ public class Foo {
         if (name == Name)
             return true;
         
-        // Do some advanced stuff with a meaningfull comment
+        // Do some advanced stuff with a meaningful comment
         // Note that code is separated by an extra line from upper condition.
         foreach (var character in name)
         {
