@@ -7,8 +7,30 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 * **Issues**: According to their *label*, an *issue* can represent:  
   * **Bug label**: An error to be fixed.  
   * **No label**: Any kind of task.
-  * **Epic label**: A milestone.
+  * **Epic label**: A milestone. You need to create it on the **issues tab** as it isn't a default Github label.
 
-* **Milestones**:  A milestone is a collection of **issues**, they represent a feature or set of bugs that, being finished will generate value for the final product. *Each Milestone must have a issue with it name (and the Epic label)*, this allows managing milestones on the kanban board.
+* **Milestones**:  A milestone is a collection of **issues**, they represent a feature or set of bugs that, being finished will generate, value for the final product. *Each Milestone must have a issue with it name, it require to being labeled as an Epic and it description will contain a link to the Milestone url*, this allows managing milestones on the kanban board (you cannot include a Milestone directly on the kanban so it need to be an issue representing it).
+
+* **Projects**: Contains a collections of issues that team will be working on during a product iteration. If an issue represents an **Epic** it is not necessary to add all issues inside the Epic into the project as long as you can use the link in the description of the Milestone.
+
+## Screenshots
+
+### A Project that contains simple dev tasks and milestones
+
+![A project](https://equilaterus.github.io/assets/img/planning/projects.PNG)
+
+## Issues (backlog)
+
+![Backlog](https://equilaterus.github.io/assets/img/planning/backlog.PNG)
+
+### Milestones (they are found inside issues tab -> button Milestones)
+
+![Milestones](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
+
+### Inside a milestone
+
+![Inside a milestone](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
+
+
 
  
