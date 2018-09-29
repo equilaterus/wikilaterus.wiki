@@ -44,6 +44,6 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 
 > Note that a real Milestone (not its *issue-like representation*), contains many issues inside it.
 
-![A real Milestone inside](https://equilaterus.github.io/assets/img/planning/milestone-inside-true.PNG)
+![Inside a real Milestone](https://equilaterus.github.io/assets/img/planning/milestone-true-inside.PNG)
 
 
