@@ -17,7 +17,7 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 
 ### Projects
 
-> A Project that contains simple dev tasks and milestones
+> A Project that contains simple dev tasks and Milestones (note that we just add **Epics** not all the issues inside them)
 
 ![A project](https://equilaterus.github.io/assets/img/planning/projects.PNG)
 
