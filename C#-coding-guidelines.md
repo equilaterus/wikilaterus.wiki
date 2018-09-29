@@ -47,4 +47,4 @@ public class Foo
 
 
 # More information
-For more information [see official C# coding convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+For more information [see official C# coding conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
