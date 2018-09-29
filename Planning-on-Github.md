@@ -29,7 +29,7 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 
 ### Inside a milestone
 
-![Inside a milestone](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
+![Inside a milestone](https://equilaterus.github.io/assets/img/planning/milestone-inside.PNG)
 
 
 
