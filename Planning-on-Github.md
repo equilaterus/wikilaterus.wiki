@@ -9,7 +9,7 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
   * **No label**: Any kind of task.
   * **Epic label**: A milestone. **Note**: In your own project, you will need to create it through **issues tab** as it isn't a default Github label.
 
-* **Milestones**:  A milestone is a collection of **issues**, they represent a feature or set of bugs that, being finished will generate, value for the final product. *Each Milestone must have a single issue with its name, it requires to be labeled as an Epic and its description will contain a link to the Milestone url*, this allows managing milestones on the project board (you cannot include a Milestone directly on them so we need to create an issue representing it).
+* **Milestones**:  A milestone is a *collection of issues*, they represent a feature or set of bugs that, being finished, will generate value for the final product. *Each Milestone must have a single issue with its name, it requires to be labeled as an Epic and its description will contain a link to the Milestone url*, this allows managing milestones on the project board (you cannot include a Milestone directly on them so we need to create an issue representing it).
 
 * **Projects**: Contains a collections of issues that team will be working on during a product iteration. If an issue represents an **Epic** it is not necessary to add all issues inside the Epic into the project as long as you can use the link in the description of the Milestone.
 
