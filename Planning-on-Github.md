@@ -23,14 +23,16 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 
 ![Backlog](https://equilaterus.github.io/assets/img/planning/backlog.PNG)
 
-### Milestones (they are found inside issues tab -> button Milestones)
+### Milestones 
 
 ![Milestones](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
 
-### Inside a milestone
+You can found them inside **Issues tab -> Milestones**. If you open them you can see all *issues* that are part of the Milestone.
 
-![Inside a milestone](https://equilaterus.github.io/assets/img/planning/milestone-inside.PNG)
+### Inside an issue representing a Milestone
 
+![Inside an issue representing a Milestone](https://equilaterus.github.io/assets/img/planning/milestone-inside.PNG)
 
+On the backlog, if you open an issue with the *Epic label* you will see something like this.
 
  
