@@ -22,22 +22,22 @@ Planning on Github is strange at first sight: names and artifacts seems to be co
 ![A project](https://equilaterus.github.io/assets/img/planning/projects.PNG)
 
 
-## Issues (backlog)
+### Issues (backlog)
 
-> This view contains all issues. You will see some of them with the **Epic Label**, do not confuse them with the Milestones, they're just the representation to be used on the *Project Boards*.
+> This view contains all issues. You will see some of them labeled as **Epic**, do not confuse with real Milestones, they're just a representation that we need to create in order to use them on the *Project Boards*.
 
 ![Backlog](https://equilaterus.github.io/assets/img/planning/backlog.PNG)
-
-
-### Milestones 
-
-> You can found the current **Milestones** inside *Issues tab -> Milestones*. If you open one of them you will see all *issues* that are part of aMilestone.
-
-![Milestones](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
-
 
 ### Inside an issue representing a Milestone
 
 > On the backlog, if you open an issue with the *Epic label* you will see something like this.
 
 ![Inside an issue representing a Milestone](https://equilaterus.github.io/assets/img/planning/milestone-inside.PNG)
+
+### Milestones 
+
+> You can found current **Milestones** (not their *issue-like representation*) inside *Issues tab -> Milestones*. If you open one of them you will see all *issues* that are part of the Milestone.
+
+![Milestones](https://equilaterus.github.io/assets/img/planning/milestones.PNG)
+
+
