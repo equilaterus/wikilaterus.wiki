@@ -1,10 +1,3 @@
----
-layout: page
-title: Blender for Videogames
-wikiPageName: Blender-for-Videogames
-menu: wiki
----
-
 > This is a WIP wikilaterus page
 
 ## Settings
