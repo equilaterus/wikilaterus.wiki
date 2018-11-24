@@ -1,3 +1,10 @@
+---
+layout: page
+title: Blender for Videogames
+wikiPageName: Blender-for-Videogames
+menu: wiki
+---
+
 > This is a WIP wikilaterus page
 
 ## Settings
@@ -14,7 +21,8 @@ N > GSL > Backface culling
 ## Hotkeys
 
 |Shorcut             |Action                                             
-|---------           |---------                                          
+|---------           |---------        
+|t                   | Toolshelve                                 
 |Home                | View all objects                                  
 |.                   | Focus selected object                             
 |ctrl + f            | Pilot view mode                                   
@@ -37,6 +45,8 @@ N > GSL > Backface culling
 |j                   | Add face between vertex
 |i                   | Inset
 |alt+m               | Merge
+|alt+p               | Generate center vertex and faces
+|ctrl+m              | Mirror
 
 * **Select loose parts**
     * Current selection [ ctrl + L ]
@@ -52,6 +62,12 @@ N > GSL > Backface culling
         * Shade Smooth: smooth selected faces
     * Edge options [ ctrl + e ]
         * Mark sharp: "removes" smooth of an edge
+
+* **Curves**
+    * *Edit mode*
+        * Set handle type [ v ]
+    * *Object mode*
+        * Convert to mesh [ alt + c ]
     
 ## Smoothing
 
@@ -74,3 +90,11 @@ N > GSL > Backface culling
 * Use **bevel modifier** with a 1.00 of weight at edges data and play with *width* and *segments* values.
 
     ![Clone Github](https://equilaterus.github.io/wikilaterus/assets/img/blender/bevel-modifier-sharp-edges.PNG)
+
+## Removing n-gons
+
+* Selecting **n-gons**
+    * Select menu > Select all by trait > Select faces by side
+* Removing
+    * Add faces and edges between vertex [ j ]
+    * Generate center vertex and faces [ alt + p ]
