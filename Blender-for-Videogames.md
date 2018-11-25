@@ -19,7 +19,7 @@
 |t                   | Toolshef                                 
 |Home                | View all objects                                  
 |.                   | Focus selected object                             
-|ctrl + f            | Pilot view mode                                   
+|shift + f           | Pilot view mode                                   
 |ctrl + alt + q      | 4 view screen (top, front, right, perspective)    
 |shift + s           | snap                                              
 |z                   | Display mode solid                                
@@ -42,16 +42,54 @@
 |alt+p               | Generate center vertex and faces
 |ctrl+m              | Mirror
 
-* **Select loose parts**
-    * Current selection [ ctrl + L ]
-    * Current pointer [ L ]
+## Modeling
 
-* **Knife** [ K ]
-    * Center [ ctrl ]  
-    * Angle constraint [ C ]
-    * Cut through [ Z ]
+> **Tab to enter edit mode**
 
-* **Editing**
+* **Selecting**
+    * **Misc**
+        * Mesh select mode [ ctrl + tab]
+        * All [ A + A ]
+        * Marker border select [ B ]
+        * Marker border un-select [ B + Middle mouse ]
+    * **Loose parts**
+        * Current selection [ ctrl + L ]
+        * Current pointer [ L ]
+
+* **Common Tools**
+    * Extrude [ E ]
+    * Bevel [ B ]
+    * Inset [ I ]
+
+
+* **Transforming**
+    * Move [ G ]
+        * Vertex slide [ G + G]
+    * Scale [ S ]
+    * Rotate [ R ]
+    * Options
+        * Select transformation axis [ X, Y or Z ]
+        * Lock transformation axis [ shift + (X, Y or Z)]
+    * **Snapping**
+        * Toogle snap [ shift + tab ]
+        * Snap on the fly [ ctrl ]
+
+* **Cutting - Adding extra elements**
+    * **General**
+        * Subdivide [ W > subdivide]
+        * Add faces and edges between vertex [ J ]
+        * Generate center vertex and faces [ alt + P ]
+    * **Knife** [ K ]
+        * Center [ ctrl ]  
+        * Angle constraint [ C ]
+        * Cut through [ Z ]
+
+* **Removing extra elements**
+    * **General**
+        * Remove doubles  [ W > remove doubles]
+        * Remove or dissolve [ X ]
+
+* **Shading**
     * Face options [ ctrl + f ]
         * Shade Smooth: smooth selected faces
     * Edge options [ ctrl + e ]
@@ -59,7 +97,7 @@
 
 * **Curves**
     * *Edit mode*
-        * Set handle type [ v ]
+        * Set handle type to automatic before modeling [ v ]        
     * *Object mode*
         * Convert to mesh [ alt + c ]
     
