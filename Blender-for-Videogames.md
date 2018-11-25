@@ -3,19 +3,20 @@
 ## Settings
 
 * Interface
-    * View manipulation > Auto depth: turn on for a better navigation between closer and far objects.
+    * View manipulation > **Auto depth**: turn on for a better navigation between closer and far objects.
 
-Layer managment add on
+    * Activate Layer managment add on
 
-System > anisotropic filtering > vbos
+    * Better performance: System > anisotropic filtering > VBOS
 
-N > GSL > Backface culling
+* Viewport
+    * N > GSL > **Backface culling** to show only visible faces (not as if always they were are double-sided).
 
 ## Hotkeys
 
 |Shorcut             |Action                                             
 |---------           |---------        
-|t                   | Toolshelve                                 
+|t                   | Toolshef                                 
 |Home                | View all objects                                  
 |.                   | Focus selected object                             
 |ctrl + f            | Pilot view mode                                   
@@ -76,9 +77,11 @@ N > GSL > Backface culling
 
 * Select all and remove **marked as sharp** founded on [ ctrl + e ].
 
-* Check **Sharp edges** from select menu and configure angle until it selects the parts where you want to add polygons.
+* Select edges where you want to add extra polygons:
+    * Select them manually.
+    * Or check **Sharp edges** from select menu and configure angle until it selects the parts where you want to add polygons.
 
-  ![Select Sharp edges](https://equilaterus.github.io/wikilaterus/assets/img/blender/select-sharp-edges.PNG)  
+        ![Select Sharp edges](https://equilaterus.github.io/wikilaterus/assets/img/blender/select-sharp-edges.PNG)  
 
 * Use **bevel modifier** with a 1.00 of weight at edges data and play with *width* and *segments* values.
 
@@ -88,6 +91,6 @@ N > GSL > Backface culling
 
 * Selecting **n-gons**
     * Select menu > Select all by trait > Select faces by side
-* Removing
+* Removing them
     * Add faces and edges between vertex [ j ]
     * Generate center vertex and faces [ alt + p ]
