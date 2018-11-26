@@ -10,57 +10,37 @@
     * Better performance: System > anisotropic filtering > VBOS
 
 * Viewport
-    * N > GSL > **Backface culling** to show only visible faces (not as if always they were are double-sided).
+    * [ N ] menu:
+        * GSL > **Backface culling** to show only visible faces (not as if always they were are double-sided).
+        * **Texture solid** to display texture models in solid mode.
 
 ## Hotkeys
 
 |Shorcut             |Action                                             
-|---------           |---------        
-|t                   | Toolshef                                 
+| ---------:         |---------        
+|T                   | Toolshef
+|N                   | Viewport menu
+|Tab                 | Edit / Object mode            
 |Home                | View all objects                                  
 |.                   | Focus selected object                             
-|shift + f           | Pilot view mode                                   
-|ctrl + alt + q      | 4 view screen (top, front, right, perspective)    
-|shift + s           | snap                                              
-|z                   | Display mode solid                                
-|alt + z             | Display mode textured                             
-|o                   | proportial                                        
-|shift tab           | snap
-|ctrl                | while moving snap on the fly
-|ctrl + b            | bevel (edit mode)
-|ctrl + a            | apply
-|alt + s             | undo scale
-|ctrl + tab          | mesh select mode
-|w                   | specials
-|alt                 | EDGE LOOP SELECT
-|ctrl + r            | Add ring loop
-|g+g                 | Special move
-|f                   | Add face
-|j                   | Add face between vertex
-|i                   | Inset
-|alt+m               | Merge
-|alt+p               | Generate center vertex and faces
-|ctrl+m              | Mirror
+|shift + F           | Pilot view mode                                   
+|ctrl + alt + Q      | 4 view screen (top, front, right, perspective)    
+|shift + S           | Snap 3D cursor / Selection
+|Z                   | Display mode solid                                
+|alt + Z             | Display mode textured                           
+|O                   | Proportional editing mode              
+|ctrl + A            | apply
+|alt + S             | undo scale
 
-## Modeling
+## Object mode
 
-> **Tab to enter edit mode**
+Transformations work mostly as edit mode. **Always apply rotation and scale** [ ctrl + A ] before animating or exporting.
 
-* **Selecting**
-    * **Misc**
-        * Mesh select mode [ ctrl + tab]
-        * All [ A + A ]
-        * Marker border select [ B ]
-        * Marker border un-select [ B + Middle mouse ]
-    * **Loose parts**
-        * Current selection [ ctrl + L ]
-        * Current pointer [ L ]
+## Edit mode
 
-* **Common Tools**
-    * Extrude [ E ]
-    * Bevel [ B ]
-    * Inset [ I ]
+> Press **tab to enter edit mode**
 
+### General
 
 * **Transforming**
     * Move [ G ]
@@ -74,10 +54,32 @@
         * Toogle snap [ shift + tab ]
         * Snap on the fly [ ctrl ]
 
+* **Selecting**
+    * **Misc**
+        * Mesh select mode [ ctrl + tab]
+        * All [ A + A ]
+        * Marker border select [ B ]
+        * Marker border un-select [ B + Middle mouse ]
+        * Loop [ alt + right click ]
+        * Ring loop [ ctrl + alt + right click ]
+    * **Loose parts**
+        * Current selection [ ctrl + L ]
+        * Current pointer [ L ]
+
+### Modeling
+
+* **Common Tools**
+    * Extrude [ E ]
+    * Bevel [ ctrl + B ]
+    * Inset [ I ]
+    * Mirror [ ctrl + M]
+
 * **Cutting - Adding extra elements**
     * **General**
         * Subdivide [ W > subdivide]
-        * Add faces and edges between vertex [ J ]
+        * Add ring loop [ ctrl + R ]
+        * Add face [ F ]
+        * Add faces and edges between vertex [ J ]        
         * Generate center vertex and faces [ alt + P ]
     * **Knife** [ K ]
         * Center [ ctrl ]  
@@ -88,12 +90,7 @@
     * **General**
         * Remove doubles  [ W > remove doubles]
         * Remove or dissolve [ X ]
-
-* **Shading**
-    * Face options [ ctrl + f ]
-        * Shade Smooth: smooth selected faces
-    * Edge options [ ctrl + e ]
-        * Mark sharp: "removes" smooth of an edge
+        * Merge [ alt + m ]
 
 * **Curves**
     * *Edit mode*
@@ -101,6 +98,16 @@
     * *Object mode*
         * Convert to mesh [ alt + c ]
     
+### Additional
+
+* **Shading**
+    * Face options [ ctrl + f ]
+        * Shade Smooth: smooth selected faces
+    * Edge options [ ctrl + e ]
+        * Mark sharp: "removes" smooth of an edge
+
+> **Workflows!** Here are some common workflows for game creation assets.
+
 ## Smoothing
 
 * Activate auto smooth at 180º.
@@ -132,3 +139,13 @@
 * Removing them
     * Add faces and edges between vertex [ j ]
     * Generate center vertex and faces [ alt + p ]
+
+## UV-Unwrap
+
+* Unwrap menu [ U ]
+    * Stitch Islands [ V ]
+        * Interchange Island [ i ]
+* Misc from UV Editor
+    * UVs menu > **Seams from Island**
+    * N > Display > **Stretch** to show UV quality
+    * New Image > **Color grid** to show sample UV.
