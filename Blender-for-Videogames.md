@@ -29,8 +29,10 @@
 |Z                   | Display mode solid                                
 |alt + Z             | Display mode textured                           
 |O                   | Proportional editing mode              
-|ctrl + A            | apply
-|alt + S             | undo scale
+|ctrl + A            | Apply
+|alt + S             | Undo scale
+|ctrl + R            | Repeat last command
+|F6                  | Active tool menu
 
 ## Object mode
 
@@ -62,6 +64,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
         * Marker border un-select [ B + Middle mouse ]
         * Loop [ alt + right click ]
         * Ring loop [ ctrl + alt + right click ]
+        * Select similar [ shift + G ]
     * **Loose parts**
         * Current selection [ ctrl + L ]
         * Current pointer [ L ]
@@ -73,6 +76,9 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Bevel [ ctrl + B ]
     * Inset [ I ]
     * Mirror [ ctrl + M]
+    * Separate [ P ]
+    * Join [ ctrl + J ]
+    * Duplicate [ shift + D ]
 
 * **Cutting - Adding extra elements**
     * **General**
@@ -130,7 +136,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
 * Use **bevel modifier** with a 1.00 of weight at edges data and play with *width* and *segments* values.
 
-    ![Clone Github](https://equilaterus.github.io/wikilaterus/assets/img/blender/bevel-modifier-sharp-edges.PNG)
+    ![Bevel modifier](https://equilaterus.github.io/wikilaterus/assets/img/blender/bevel-modifier-sharp-edges.PNG)
 
 ## Removing n-gons
 
@@ -145,7 +151,21 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 * Unwrap menu [ U ]
     * Stitch Islands [ V ]
         * Interchange Island [ i ]
+    * Weld align [ W ]
+    * Unwrap on the UV Editor view [ E ]
+* View multiple objects
+    * Select other objects (be sure that each of them have all vertex selected on the UV Editor) and lastly the object that you're editing.
+    * On the *View* menu enable **Draw other objects**.
+* Unwrap using same size for each part:
+    ![Unwrap following quads](https://equilaterus.github.io/wikilaterus/assets/img/blender/unwrap-follow-quads.PNG)
+
+    * [ U ] and select Following Quads.
+    * If it fails [ U ] -> Reset 
+
 * Misc from UV Editor
     * UVs menu > **Seams from Island**
     * N > Display > **Stretch** to show UV quality
     * New Image > **Color grid** to show sample UV.
+    * From the bottom menu activate an icon with a *mesh and a cursor*. 
+        * It will **Keep UV mode and mesh selection in sync**.
+        * Disable it for editing parts of UV.
