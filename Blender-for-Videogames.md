@@ -168,4 +168,4 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * New Image > **Color grid** to show sample UV.
     * From the bottom menu activate an icon with a *mesh and a cursor*. 
         * It will **Keep UV mode and mesh selection in sync**.
-        * Disable it for editing parts of UV.
+        * Disable this option to edit UV parts.
