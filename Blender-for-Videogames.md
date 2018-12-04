@@ -172,6 +172,11 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
         * It will **Keep UV mode and mesh selection in sync**.
         * Disable this option to edit UV parts.
 
+* You can add multiple UVs to add more details to some parts of the model and then bake all changes on a single UV. *Texture baking*.
+
+    * At **Data** tab you can add UVs.
+    * Remove them before exporting. 
+
 ## Baking
 
 > Located at **Render Menu**. 
@@ -205,5 +210,16 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Stroke method [ E ]
     * Paint: *Mix mode*.
     * Erase: *Erase alpha mode*.
+    * Bleed: outer margin to avoid artifacts on compressed versions of the texture. [ Broken on 2.78 - 2.79c https://developer.blender.org/T50831]
+
+* Add multiple slots for each type of detail. For example:
+   * Color variation.
+   * Border details:
+        * Activate *Cavity Mask*.
+        * Add a *Subdivide modifier* with a *Simple* subdivision type. **DO NOT APPLY IT**.
+
+
+
+
 
 
