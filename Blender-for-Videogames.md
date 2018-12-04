@@ -201,6 +201,12 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * When you have finished with materials, baking and use this bake option to generate a unique texture with all filters applied.
     * It works even when you create multiple UVs to add detail to certain parts of your model.
 
+## Materials
+
+* Use them to previsualize your changes and also to prepare a **Texture baking** step.
+  * Create a material and add textures:
+     * For the *Normals* be sure that the affect *Geometry > Normal* and to select at *Image Sampling* **Normal Map > Tangent**.
+     * For detail textures (over textures) be sure to change the **Blending Mode** to **Multiply**.
  
 ## Painting
 
@@ -217,6 +223,10 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
    * Border details:
         * Activate *Cavity Mask*.
         * Add a *Subdivide modifier* with a *Simple* subdivision type. **DO NOT APPLY IT**.
+
+* Gradient:
+   * Stroke method: line.
+   * Paint on perspective mode with a FOV of 250 [ N menu ].
 
 
 
