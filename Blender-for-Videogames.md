@@ -61,6 +61,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * **Misc**
         * Mesh select mode [ ctrl + tab]
         * All [ A + A ]
+        * Invert selection [ ctrl + i ]
         * Marker border select [ B ]
         * Marker border un-select [ B + Middle mouse ]
         * Loop [ alt + right click ]
@@ -196,6 +197,13 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * It works even when you create multiple UVs to add detail to certain parts of your model.
 
  
+## Painting
 
+* General
+    * Brush size [ F ]
+    * Strength [ shift + F ]
+    * Stroke method [ E ]
+    * Paint: *Mix mode*.
+    * Erase: *Erase alpha mode*.
 
 
