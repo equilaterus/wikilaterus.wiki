@@ -45,6 +45,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 ### General
 
 * **Transforming**
+    * Reset position [ alt + G ]
     * Move [ G ]
         * Vertex slide [ G + G]
     * Scale [ S ]
@@ -169,3 +170,13 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * From the bottom menu activate an icon with a *mesh and a cursor*. 
         * It will **Keep UV mode and mesh selection in sync**.
         * Disable this option to edit UV parts.
+
+## Baking
+
+> Located at **Render Menu**. Create a new image at the UV Editor, be sure that it is active, select *Bake Mode* and disable *Clear* at the **Render Menu** before baking.
+
+* Ambient Occlusion
+    * White background image.
+
+
+
