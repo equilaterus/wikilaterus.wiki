@@ -173,7 +173,12 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
 ## Baking
 
-> Located at **Render Menu**. Create a new image at the UV Editor, be sure that it is active, select *Bake Mode* and disable *Clear* at the **Render Menu** before baking.
+> Located at **Render Menu**. 
+
+* General:
+    * Create a new image at the UV Editor, be sure that it is active. Keep a backup of your textures.
+    * Select *Bake Mode* and disable *Clear* at the **Render Menu** before proceed.
+    * To bake from a Hi-Poly to a low-poly select Hi then Low. Check Selected to active.
 
 * Ambient Occlusion
     * White background image.
