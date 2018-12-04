@@ -179,6 +179,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Create a new image at the UV Editor, be sure that it is active. Keep a backup of your textures.
     * Select *Bake Mode* and disable *Clear* at the **Render Menu** before proceed.
     * To bake from a Hi-Poly to a low-poly select Hi then Low. Check Selected to active.
+    * To improve rendering quality at **World** menu increase **Gathering** > **Samples** (even if it is disabled).
 
 * Ambient Occlusion
     * White background image.
