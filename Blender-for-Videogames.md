@@ -56,6 +56,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * **Snapping**
         * Toogle snap [ shift + tab ]
         * Snap on the fly [ ctrl ]
+    * You can change the pivot point at the bottom of the Viewport, next to *Viewport Shading*.
 
 * **Selecting**
     * **Misc**
