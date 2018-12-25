@@ -3,7 +3,8 @@
 ## Static Meshes
 
 Naming:
-* Export as **SM_CamelCaseName**.
+* Create meshes using **CamelCase**.
+* Export the whole object as **SM_CamelCaseName**.
 * Name textures **T_CamelCaseName_SUFFIX**, replacing SUFFIX with:
   * **_D**: Diffuse/Color Map
   * **_N**: Normal Map
@@ -18,10 +19,6 @@ Naming:
   * **_F**: Flow Map
 * More info: [Naming Convention](https://www.tomlooman.com/ue4-naming-convention/)
 
-*
-
-
-## Links
-
-* [Naming Convention](https://www.tomlooman.com/ue4-naming-convention/)
-* [Static Meshes Pipeline](https://docs.unrealengine.com/en-us/Engine/Content/FBX/StaticMeshes)
+Collisions:
+* Add a custom *convex* mesh with the name **UCX_MeshName**, where *MeshName* is the exact name of the mesh that will have a collision.
+* More info and advanced scenarios: [Static Meshes Pipeline](https://docs.unrealengine.com/en-us/Engine/Content/FBX/StaticMeshes)
