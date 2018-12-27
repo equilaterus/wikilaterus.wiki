@@ -244,7 +244,11 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
    * Stroke method: line.
    * Paint on perspective mode with a FOV of 250 [ N menu ].
 
+## Exporting
 
+* As of Blender 2.78 keep the default settings and add check *Tanget Space* in the *Geometries* option of the FBX exporter.
+
+  ![Blender 2.78 to UE export settings](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-fbx-export-tangent.png)
 
 
 
