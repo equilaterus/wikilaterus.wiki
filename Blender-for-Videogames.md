@@ -246,7 +246,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
 ## Exporting
 
-* As of Blender 2.78 keep the default settings and check *Tanget Space* option in the *Geometries* tab of the FBX exporter.
+* As of Blender 2.78 keep the default settings and check *Tangent Space* option in the *Geometries* tab of the FBX exporter.
 
   ![Blender 2.78 to UE export settings](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-fbx-export-tangent.png)
 
