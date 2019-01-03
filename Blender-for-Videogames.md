@@ -215,16 +215,19 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 ## Baking with Cycles
 
 * General:
-    * Add *Nodes* [ shift + a ] 
+    * Add *Nodes* [ shift + a ]
+    * Open *Node Editor View*.
     * Be sure to select the correct **Texture Node** when backing.
     * Select *Bake Mode* and disable *Clear* at the **Render Menu** before proceed.
     * To bake from a Hi-Poly to a low-poly select Hi then Low. Check Selected to active.
     * Sampling settings:
+
     ![Sampling settings for cycles](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-cycles-samples.png)
 
 * Normals:
     * To bake from a Hi-Poly to a low-poly select Hi then Low. Check Selected to active.
     * Adjust Ray Distance.
+
     ![Baking normals on cycles](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-cycles-normals.png)
 
 * Baking multiple normals:
