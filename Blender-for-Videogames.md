@@ -224,9 +224,16 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 * Normals:
     * To bake from a Hi-Poly to a low-poly select Hi then Low. Check Selected to active.
     * Adjust Ray Distance.
+    ![Baking normals on cycles](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-cycles-normals.png)
 
-
-
+* Baking multiple normals:
+    * This workarround uses color baking to consolidate multiple UVs into a single one. This procedure is to add more details to a part of the model and then optimize the size by backing everything into a single texture.
+    * Create different UV-Maps to add more detail and configure a material as here (note the unconnected node for the bake resulting texture):
+    ![Baking multiple normals different UVs](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-cycles-multiple-uvs.png)
+    * Add a material and apply it to the rest of the model, create a *Default Normal Texture* (RGB: 0.5, 0.5, 1.0.):
+    ![Baking multiple normals different Materials](https://equilaterus.github.io/wikilaterus/assets/img/blender-cycles-multiple-baking-mat.png)
+    * While selecting the unconnected *Resulting Node* (Image Texture named: NewNormal in the picture) bake *Diffuse Color*.
+    ![Baking color on cycles](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-cycles-baking-color.png)
 
 ### Baking FAQ:
 
