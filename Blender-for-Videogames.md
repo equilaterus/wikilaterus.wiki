@@ -269,6 +269,8 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
  
 ## Painting
 
+> This workflow of Blender is partially broken. It is recommended to use it with caution (to add details and not for a complete asset painting). If you have access to **Substance Painter** it is better to use it, if not, you can *Bake base difusse colors* and use **Gimp** and/or **Krita** for texture painting. 
+
 * General
     * Brush size [ F ]
     * Strength [ shift + F ]
@@ -291,10 +293,27 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
 ### Textures
 
-* Save as an image and open them on Gimp. Use UVPadder to fill empty spaces in the texture. 
+### Texture Padding - Dilation
 
-  * [UVPadder for Gimp Original Forum Post](https://polycount.com/discussion/114616/uvpadder-filter-for-gimp-2-6)
-  * [Download UVPadder](https://drive.google.com/file/d/1RCsXhOGDbCiR0eMkQT4hv1smSN6ODF9A/view) and see instructions on *readme.txt*.
+* If you worked with **Substance Painter** be sure to enable [Infinite Padding Generation](https://support.allegorithmic.com/documentation/spdoc/padding-134643719.html) to avoid artifact when the Game Engine generates Mipmaps. 
+
+  ![Substance Painter Infinite Padding](https://support.allegorithmic.com/documentation/spdoc/files/134643719/134643715/1/1441729899000/padding_zoom.gif)
+
+  ![Substance Painter Padding comparison](https://support.allegorithmic.com/documentation/spdoc/files/134643719/134643718/1/1441729897000/padding_toggle.gif)
+
+* If you worked with open source software, there is an alternative that generates a similar effect:
+
+  * Save as an image and open it up on Gimp. Use UVPadder to fill empty spaces in the texture. 
+
+    * [UVPadder for Gimp Original Forum Post](https://polycount.com/discussion/114616/uvpadder-filter-for-gimp-2-6)
+    * [Download UVPadder](https://drive.google.com/file/d/1RCsXhOGDbCiR0eMkQT4hv1smSN6ODF9A/view) and see instructions on *readme.txt*.
+    * It works with *Windows* and *Linux*, there is the source that you can use to compile for other OS.
+
+* If the method doesn't work, you can at least fill your empty space of the texture with a *common* color to avoid highly visible artifacts. For example see this image took from the following video of *JDGameArt*:
+
+  ![UV Image empty space filled with color](https://equilaterus.github.io/wikilaterus/assets/img/blender/uv-empty-color.png)
+
+  Full video with a discussion regarding to this topic: [![Mipmaps, UV Seams, & UV Padding](https://img.youtube.com/vi/GD7mlc6h4N8/0.jpg)](https://youtu.be/GD7mlc6h4N8) 
 
 ### Model
 
