@@ -313,7 +313,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
   ![UV Image empty space filled with color](https://equilaterus.github.io/wikilaterus/assets/img/blender/uv-empty-color.png)
 
-  Full video with a discussion regarding to this topic: [![Mipmaps, UV Seams, & UV Padding](https://img.youtube.com/vi/GD7mlc6h4N8/0.jpg)](https://youtu.be/GD7mlc6h4N8) 
+  Full video with a discussion regarding this topic: [![Mipmaps, UV Seams, & UV Padding](https://img.youtube.com/vi/GD7mlc6h4N8/0.jpg)](https://youtu.be/GD7mlc6h4N8) 
 
 ### Model
 
