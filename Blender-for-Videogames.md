@@ -183,12 +183,15 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * UVs menu > **Seams from Island**
     * N > Display > **Stretch** to show UV quality
     * New Image > **Color grid** to show sample UV.
-    * From the bottom menu activate an icon with a *mesh and a cursor*. 
-        * It will **Keep UV mode and mesh selection in sync**.
-        * Disable this option to edit UV parts.
+    * **Keep UV mode and mesh selection in sync** (Disable this option to edit UV parts).
 
-* You can add multiple UVs to add more details to some parts of the model and then bake all changes on a single UV. *Texture baking*.
+      ![UV Sync](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-uv-sync.png)
 
+    * **Snap to pixels** (recommended to be activated):
+
+      ![UV Sync](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-uv-snap-pixels.png)
+
+* You can add multiple UVs to add more details to some parts of the model and then bake all changes on a single UV. *See Texture baking section*.
     * At **Data** tab you can add UVs.
     * Remove them before exporting. 
 
@@ -272,7 +275,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Stroke method [ E ]
     * Paint: *Mix mode*.
     * Erase: *Erase alpha mode*.
-    * Bleed: outer margin to avoid artifacts on compressed versions of the texture. [ Broken on 2.78 - 2.79c https://developer.blender.org/T50831]
+    * Bleed: outer margin to avoid artifacts on compressed versions of the texture. [Broken on 2.78 - 2.79c](https://developer.blender.org/T50831) - it is recommended to export them and use UVPadder on Gimp to fix this issue and even create better textures that will not show artifacts when mipmaps are generated on the Game Engine.
 
 * Add multiple slots for each type of detail. For example:
    * Color variation.
