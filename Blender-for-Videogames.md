@@ -206,7 +206,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Background image RGB: 0.5, 0.5, 1.0.
 
 * Solid color
-    * Background image HSV: 0, 0, 0.5.
+    * Background image *alpha*. **Keep alpha color for empty parts as for exporting we will use a padding algorithm on Gimp (UVPadder) to generate better textures for mipmaps generatio** (*See exporting section for more information*).
 
 ## Baking with Blender Internal
 
@@ -275,7 +275,7 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Stroke method [ E ]
     * Paint: *Mix mode*.
     * Erase: *Erase alpha mode*.
-    * Bleed: outer margin to avoid artifacts on compressed versions of the texture. [Broken on 2.78 - 2.79c](https://developer.blender.org/T50831) - it is recommended to export them and use UVPadder on Gimp to fix this issue and even create better textures that will not show artifacts when mipmaps are generated on the Game Engine.
+    * Bleed: outer margin to avoid artifacts on compressed versions of the texture. [Broken on 2.78 - 2.79c](https://developer.blender.org/T50831) - it is recommended to export them and use UVPadder on Gimp to fix this issue and even create better textures that will not show artifacts when mipmaps are generated on the Game Engine (*See Texture Exporting section for more details*).
 
 * Add multiple slots for each type of detail. For example:
    * Color variation.
@@ -287,7 +287,15 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
    * Stroke method: line.
    * Paint on perspective mode with a FOV of 250 [ N menu ].
 
+
+
 ## Exporting
+
+### Textures
+
+* Save as an image and open them on Gimp. Use UVPadder to fill empty spaces in the texture.
+
+### Model
 
 * As of Blender 2.78 keep the default settings and check *Tangent Space* option in the *Geometries* tab of the FBX exporter.
 
