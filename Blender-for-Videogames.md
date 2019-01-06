@@ -287,13 +287,14 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
    * Stroke method: line.
    * Paint on perspective mode with a FOV of 250 [ N menu ].
 
-
-
 ## Exporting
 
 ### Textures
 
-* Save as an image and open them on Gimp. Use UVPadder to fill empty spaces in the texture.
+* Save as an image and open them on Gimp. Use UVPadder to fill empty spaces in the texture. 
+
+  * [UVPadder for Gimp Original Forum Post](https://polycount.com/discussion/114616/uvpadder-filter-for-gimp-2-6)
+  * [Download UVPadder](https://drive.google.com/file/d/1RCsXhOGDbCiR0eMkQT4hv1smSN6ODF9A/view) and see instructions on *readme.txt*.
 
 ### Model
 
