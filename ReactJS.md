@@ -1,5 +1,9 @@
 ## Code samples
 
+### Testing
+
+* Combining functional and snapshot testing: [Component](https://github.com/dacanizares/ReactJS-Redux-Examples/blob/master/todo-app/src/components/SingleForm.js) - [Tests](https://github.com/dacanizares/ReactJS-Redux-Examples/blob/master/todo-app/src/components/SingleForm.test.js)
+
 ### Redux
 
 * Functional Components and Containers exmaples:
