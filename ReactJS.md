@@ -6,6 +6,10 @@
 
 * Snapshot test with mocks, sample data and negative tests: [Component](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/components/Users.js) - [Tests](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/components/Users.test.js)
 
+* Reducers tests:
+  * [Reducer for Dictionary-Shape](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/reducers/todos.js) - [Tests](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/reducers/todos.test.js)
+  * [Reducer for Array](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app/src/reducers/todos.js) - [Tests](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app/src/reducers/todos.test.js)
+
 ### Redux
 
 * Functional Components and Containers examples:
@@ -37,4 +41,8 @@
   * [Root component](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/components/Root.js) and [child components with access to Router](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/containers/VisibleTodoList.js) and [Selectors](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/selectors/index.js).
 
   * [Reducer composition](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/reducers/todos.js) and [Actions](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/actions/index.js). State using *Dictionary Shape* and [Selectors](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/selectors/index.js) to convert it into *Values Array*.
+
+### FAQ
+
+* React Router changes url params but doesn't re-mount component: https://stackoverflow.com/questions/48009825/force-remounting-component-when-react-router-params-changing
 
