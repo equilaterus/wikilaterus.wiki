@@ -12,6 +12,8 @@
 
 ### Redux
 
+* **Condensed example**: [redux_sample_in_one_file.js](https://gist.github.com/dacanizares/2684684c5b7a9031570a4ef501e8f579)
+
 * Functional Components and Containers examples:
 
   * **Basic**: [Functional Component](https://github.com/dacanizares/ReactJS-Redux-Examples/blob/master/todo-app/src/components/TodoList.js) - [Container](https://github.com/dacanizares/ReactJS-Redux-Examples/blob/master/todo-app/src/containers/VisibleTodoList.js) - [How to use it](https://github.com/dacanizares/ReactJS-Redux-Examples/blob/master/todo-app/src/components/App.js)
