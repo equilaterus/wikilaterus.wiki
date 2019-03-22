@@ -26,6 +26,11 @@
     * [Simple API call](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/api/UsersApi.js) - [Actions](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/actions/index.js) - [Reducers](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/reducers/index.js) - [Create store](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/index.js).
     * See also *HOC extending functional component*: [Functional Component](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/components/Users.js) - [HOC](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/wrappers/withLoading.js) - [Container](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/containers/UsersContainer.js) - [How to use it](https://github.com/dacanizares/reactjs-redux-thunk-example/blob/master/src/components/App.js)
 
+* Redux-Forms:
+
+  * [Form]: (https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamForm.js)
+  * [Editing]: (https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamEdit.js)
+
 * Selectors:
   
   * Library [reselect](https://github.com/reduxjs/reselect)
