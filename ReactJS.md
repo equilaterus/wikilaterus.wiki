@@ -28,8 +28,7 @@
 
 * Redux-Forms:
 
-  * [Form]: (https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamForm.js)
-  * [Editing]: (https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamEdit.js)
+  * [Form](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamForm.js) - [Editing](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamEdit.js)
 
 * Selectors:
   
