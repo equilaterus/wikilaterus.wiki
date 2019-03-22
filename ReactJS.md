@@ -44,6 +44,8 @@
 
   * [Root component](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/components/Root.js) and [child components with access to Router](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/containers/VisibleTodoList.js) and [Selectors](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/selectors/index.js).
 
+  * [Bind history to the router](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/App.js), [Create manual history](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/history.js) and [use it to redirect](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/actions/index.js)
+
   * [Reducer composition](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/reducers/todos.js) and [Actions](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/actions/index.js). State using *Dictionary Shape* and [Selectors](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/selectors/index.js) to convert it into *Values Array*.
 
 ### FAQ
