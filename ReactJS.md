@@ -48,6 +48,8 @@
 
   * [Reducer composition](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/reducers/todos.js) and [Actions](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/actions/index.js). State using *Dictionary Shape* and [Selectors](https://github.com/dacanizares/reactjs-redux-examples/blob/master/todo-app-router-selectors-advanced/src/selectors/index.js) to convert it into *Values Array*.
 
+  * [React Portals](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/Modal.js) This is an example for modals. [Use of the modal](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/src/components/streams/StreamDelete.js). [Add the div in index.html](https://github.com/pipecaniza/React-Traning/blob/master/streams/client/public/index.html)
+
 ### FAQ
 
 * React Router changes url params but doesn't re-mount component: https://stackoverflow.com/questions/48009825/force-remounting-component-when-react-router-params-changing
