@@ -1,3 +1,7 @@
+## Kudu/SCM console portal
+
+To access **Kudu/SCM console portal* navigate to http://MYAPPSERVICE.scm.azurewebsites.net. For more information check [this link](https://blogs.msdn.microsoft.com/benjaminperkins/2017/11/08/how-to-access-kudu-scm-for-an-azure-app-service-environment-ase/)
+
 ## json-server
 
 1. Create an **App Service**. Wait till it's implemented, then go to the *Deployment Center* and configure your Repo with the **Kudu** path.
