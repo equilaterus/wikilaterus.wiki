@@ -40,7 +40,7 @@
      * Or do it using [Visual Studio UI](https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio#configure-package-properties)
    * Other types of projects: [See guide](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package)
 
-2. Open your **Travis CI** account and link your repo to the CI.
+2. Open your **AppVeyor** account and link your repo to the CI.
 
 3. Go to the *Configuration* > *Settings* > *General* and configure your **Project Version** and enable **.NET Core .csproj patching**.
 
