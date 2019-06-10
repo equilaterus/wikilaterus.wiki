@@ -267,8 +267,6 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
 
   * On *edit mode* selecting all the *faces* check at the *UV editor* that you've selected the correct image to bake to.
 
-    ![No object or images found to bake to](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-bake-no-active-images-objects.png)
-
   * Check that the objects are visible for rendering on the Hierarchy menu.
 
     ![No object or images found to bake to](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-no-object-images-bake.png)
