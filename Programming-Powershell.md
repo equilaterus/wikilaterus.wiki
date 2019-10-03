@@ -1,4 +1,10 @@
+## Equilaterus CLI-Tools
+
+We've created a set of scripts to make easier your life: [See GitHub Repo](https://github.com/equilaterus/cli-tools-powershell).
+
 ## Command Line Util - Snippet
+
+If you don't want to use our CLI-Tools, here is a snippet to create a basic PowerShell utility:
 
 ```powershell
 write-host "TITLE"
