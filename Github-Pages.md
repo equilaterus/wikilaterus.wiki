@@ -1,6 +1,6 @@
-## What is the language that GitHub Pages uses?
+## Bootstrap integration
 
-It uses a template language called [Liquid](https://shopify.github.io/liquid/) written in Ruby.
+We have a project to easily integrate any Bootstrap theme with your GitHub Pages website. Check [bootlaterus.gh-pages](https://github.com/equilaterus/bootlaterus.gh-pages).
 
 ## Install Ruby
 
@@ -59,4 +59,7 @@ bundle install
 
 * My repo says that I have a vulnerability: 
   * *Update nokogiri to version >= 1.8.5* [CVE-2018-14404](https://nvd.nist.gov/vuln/detail/CVE-2018-14404?fbclid=IwAR0FPQ8JNTYA0G0I0kYIyafCk0eh4uX4GMb-kVDz7bVKL1rEL8IcAi4r6u8) 
-    * **FIX**: Update github-pages gem.
+    * **FIX**: Update github-
+
+* What is the language that GitHub Pages uses?
+  * It uses a template language called [Liquid](https://shopify.github.io/liquid/) written in Ruby.
