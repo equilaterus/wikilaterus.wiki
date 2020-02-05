@@ -112,14 +112,14 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
         * Subdivide 
           * 2.7: [ W > subdivide]
           * 2.8: On the edit menu (top left - on edit mode) click on **Edge** > **Subdivide**.
-            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/ blender2.8-editmenu.png) 
+            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-editmenu.png) 
         * Add ring loop [ ctrl + R ]
         * Add face [ F ]
         * Add faces and edges between vertex [ J ]        
         * Generate center vertex and faces
           * 2.7: [ alt + P ]
           * 2.8: On the edit menu (top left - on edit mode) click on **Face** > **Poke faces**.
-            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/ blender2.8-editmenu.png) 
+            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-editmenu.png) 
     * **Knife** [ K ]
         * Center [ ctrl ]  
         * Angle constraint [ C ]
@@ -138,10 +138,14 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
             * **Fill**: Full.
             * **Bevel**: Custom value to set width.
             * **Resolution**: Custom value to set detail.
+        * On 2.8 you'll find Bezier Curve settings under the right-side main menu in *Object Data Properties* (a green icon):
+          ![Blender Bezier Curve Settings](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-beziercurve.png) 
     * *Edit mode*
         * *Select All* and *Set handle type to automatic* before modeling [ v ]        
     * *Object mode*
-        * Convert to mesh [ alt + c ]
+        * 2.7: Convert to mesh [ alt + c ]
+        * 2.8: Convert to mesh by going to the Object Menu (top left menu with Object Mode open) then go to **Object > Convert to mesh from Curve...**.
+          ![Blender Convert Bezier Curve to mesh](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-objectmenu.png)
     
 ### Additional
 
