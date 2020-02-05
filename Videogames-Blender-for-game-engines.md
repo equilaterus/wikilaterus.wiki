@@ -1,18 +1,15 @@
-> This is a WIP wikilaterus page
-
-## Recommended Blender Course!
-
-![Blender Game Asset Creation](https://cloud.blender.org/api/storage/file/eb/ebf6b6be02644a506e1d7e63825acb4a-l.jpg)
-
-You can try some free lessons but the full content is available for **Blender Cloud Subscribers**: [See more](https://cloud.blender.org/p/game-asset-creation/56041550044a2a00d0d7e068)
+> Blender 2.8 compatibility WIP
 
 ## Addons
 
 * TexTools for Blender
   * [Official page](http://renderhjs.net/textools/blender/)
   * [Repository](https://bitbucket.org/renderhjs/textools-blender/src/master/)
+  * [Blender 2.8 Port](https://github.com/SavMartin/TexTools-Blender)
 
-## Settings
+## Recommended settings
+
+### Settings for Blender 2.7x
 
 * Interface
     * View manipulation > **Auto depth**: turn on for a better navigation between closer and far objects.
@@ -26,25 +23,33 @@ You can try some free lessons but the full content is available for **Blender Cl
         * GSL > **Backface culling** to show only visible faces (not as if always they were are double-sided).
         * **Texture solid** to display texture models in solid mode.
 
-## Hotkeys
+## General Hotkeys
 
-|Shorcut             |Action                                             
-| ---------:         |:---------        
-|T                   | Toolshef
-|N                   | Viewport menu
-|Tab                 | Edit / Object mode            
-|Home                | View all objects                                  
-|.                   | Focus selected object                             
-|shift + F           | Pilot view mode                                   
-|ctrl + alt + Q      | 4 view screen (top, front, right, perspective)    
-|shift + S           | Snap 3D cursor / Selection
-|Z                   | Display mode solid                                
-|alt + Z             | Display mode textured                           
-|O                   | Proportional editing mode              
-|ctrl + A            | Apply
-|alt + S             | Undo scale
-|shift + R           | Repeat last command
-|F6                  | Active tool menu
+|Action                                               |2.8                 | 2.7            
+|:---------                                           | -------------------|--------------  
+| Tool Shelf                                          | **T**              | T              
+| Tool Shelf window                                   | **Shift + Space**  |                
+| Expand current Viewport                             | **Ctrl + Space**   |                
+| Sidenavbar (AKA Viewport menu)                      | **N**              | N              
+| Edit / Object mode                                  | **Tab**            | Tab            
+| View all objects                                    | **Home**           | Home             
+| Focus selected object                               | **Numpad .**       | .              
+| Focus and hide everything else                      | **/**              |                           
+| Pilot view mode                                     | **Shift + `**      | Shift + F        
+| 4 view screen (top, front, right, perspective)      | **Ctrl + Alt + Q** | Ctrl + Alt + Q   
+| Snap 3D cursor / Selection                          | **Shift + S**      | Shift + S      
+| Display mode                                        | **Z**              |                
+| Display mode solid                                  |                    | Z                
+| Display mode textured                               |                    | Alt + Z        
+| Proportional editing mode                           | **O**              | O              
+| Apply                                               | **Ctrl + A**       | Ctrl + A       
+| Clear / Undo scale                                  | **Alt + S**        | Alt + S        
+| Repeat last command                                 | **Shift + R**      | Shift + R      
+| Add                                                 | **Shift + A**      | Shift + A      
+| Active tool menu                                    |                    | F6             
+| Quick Access Menu                                   | **Q**              |                
+
+
 
 ## Object mode
 
