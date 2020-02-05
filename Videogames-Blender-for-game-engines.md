@@ -114,12 +114,17 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
           * 2.8: On the edit menu (top left - on edit mode) click on **Edge** > **Subdivide**.
             ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-editmenu.png) 
         * Add ring loop [ ctrl + R ]
+        * **Face menu** [ ctrl + F]
+        * **Edge menu** [ ctrl + E]
+        * **Vertex menu** [ ctrl + V]
         * Add face [ F ]
         * Add faces and edges between vertex [ J ]        
         * Generate center vertex and faces
           * 2.7: [ alt + P ]
-          * 2.8: On the edit menu (top left - on edit mode) click on **Face** > **Poke faces**.
-            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-editmenu.png) 
+          * 2.8:
+            * [control + F] > Poke Faces.
+            * On the edit menu (top left - on edit mode) click on **Face** > **Poke faces**.
+              ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-editmenu.png) 
     * **Knife** [ K ]
         * Center [ ctrl ]  
         * Angle constraint [ C ]
@@ -161,11 +166,15 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
 
 * Activate **Auto Smooth** at 180º.
 
-  ![Autosmooth](https://equilaterus.github.io/wikilaterus/assets/img/blender/auto-smooth.PNG)
+  * 2.7: Object data tab > Normals:
+    ![Autosmooth](https://equilaterus.github.io/wikilaterus/assets/img/blender/auto-smooth.PNG)
+  * 2.8: Right menu under Object Menu (top left menu with Object Mode open) then go to **Object > Normals**.
+    ![Autosmooth Blender 2.8](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-autosmooth.PNG)
+    
 
-* Select faces and use **Shade Smooth** using [ ctrl + f ]
+* Select faces and use **Shade Smooth** using [ ctrl + F ]
 
-* Mark sharp required edges using option at [ ctrl + e] 
+* Mark sharp required edges using option at [ ctrl + E ] 
 
 * *Note*: [Edge Split Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/edge_split.html) can be used to achieve the same effect as **Auto Smooth**.
 
