@@ -1,4 +1,4 @@
-> Blender 2.8 compatibility WIP. Tested and updated until **Smoothing** Section.
+> Blender 2.8 tested!
 
 ## Addons
 
@@ -187,9 +187,12 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
         ![Select Sharp edges](https://equilaterus.github.io/wikilaterus/assets/img/blender/select-sharp-edges.PNG)  
 
 * Use **bevel modifier** with a 1.00 of weight at edges data and play with *width* and *segments* values.
-
-    ![Bevel modifier](https://equilaterus.github.io/wikilaterus/assets/img/blender/bevel-modifier-sharp-edges.PNG)
-
+  
+  * 2.7:
+      ![Bevel modifier sample Blender 2.7](https://equilaterus.github.io/wikilaterus/assets/img/blender/bevel-modifier-sharp-edges.PNG)
+  * 2.8:
+      ![Bevel modifier sample Blender 2.8](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender2.8-bevel-modifier-sharp-edges.png)
+    
 ## Removing n-gons
 
 * Selecting **n-gons**
@@ -232,5 +235,27 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
 
   ![Blender to UE export settings](https://equilaterus.github.io/wikilaterus/assets/img/blender/blender-fbx-export-tangent.png)
 
+### Exporting animations and Rigs:
+
+Please refer to this tools:
+
+#### Mr. Manequinns Tools
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UCESgYBphLY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[Project page](https://gumroad.com/l/MrMannequinsTools)
+
+### Mixamo
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0N4gtmDANKo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[Project page](https://www.mixamo.com/)
+
+You may want to check [this tool](https://www.unrealengine.com/marketplace/en-US/product/mixamo-animation-retargeting) to enable Auto Retargeting, so your Mixamo Characters are compatible with UE4 Skeletons.
 
 
+### Auto Rig Pro (PAID)
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jyXxI4Mw05E" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[Project page](https://blendermarket.com/products/auto-rig-pro)
