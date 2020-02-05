@@ -1,4 +1,4 @@
-> Blender 2.8 compatibility WIP
+> Blender 2.8 compatibility WIP. Tested and updated until **Smoothing** Section.
 
 ## Addons
 
