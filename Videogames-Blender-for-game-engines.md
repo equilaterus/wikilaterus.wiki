@@ -74,21 +74,27 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
     * **Snapping**
         * Toogle snap [ shift + tab ]
         * Snap on the fly [ ctrl ]
-    * **2.8** sets the pivot point as your 3D by default. On **2.7**g you can change the pivot point at the bottom of the Viewport, next to *Viewport Shading*.
+    * **2.8** sets the pivot point as your 3D by default. On **2.7** you can change the pivot point at the bottom of the Viewport, next to *Viewport Shading*.
 
 * **Selecting**
+    * **Box** [B] 
+        * Un-select [ B + Middle mouse ]
+    * **Circle*** [C] 
+        * Un-select [ C + Middle mouse ]
     * **Misc**
-        * Mesh select mode [ ctrl + tab]
+        * Mesh select mode
+          * 2.8: [ 1, 2 or 3]
+          * 2.7: [ ctrl + tab]
         * All [ A + A ]
         * Invert selection [ ctrl + i ]
-        * Marker border select [ B ]
-        * Marker border un-select [ B + Middle mouse ]
         * Loop [ alt + right click ]
-        * Ring loop [ ctrl + alt + right click ]
+        * Ring loop 
+          * 2.8: [ ctrl + alt + right click ]
+          * 2.7: [ ctrl + alt + click ]
         * Select similar [ shift + G ]
     * **Loose parts**
         * Current selection [ ctrl + L ]
-        * Current pointer [ L ]
+        * Current mouse pointing location [ L ]
 
 ### Modeling
 
