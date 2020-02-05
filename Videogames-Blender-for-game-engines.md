@@ -53,7 +53,7 @@
 
 ## Object mode
 
-Transformations work mostly as edit mode. **Always apply rotation and scale** [ ctrl + A ] before animating or exporting.
+Transformations work mostly as edit mode (*see below*). **Always apply rotation and scale** [ ctrl + A ] before animating or exporting.
 
 ## Edit mode
 
@@ -66,14 +66,15 @@ Transformations work mostly as edit mode. **Always apply rotation and scale** [ 
     * Move [ G ]
         * Vertex slide [ G + G]
     * Scale [ S ]
-    * Rotate [ R ]
+    * Rotate [ R ] 
+        * *2.8*: Press again for toggling pivot between local and 3D Cursor.
     * Options
         * Select transformation axis [ X, Y or Z ]
         * Lock transformation axis [ shift + (X, Y or Z)]
     * **Snapping**
         * Toogle snap [ shift + tab ]
         * Snap on the fly [ ctrl ]
-    * You can change the pivot point at the bottom of the Viewport, next to *Viewport Shading*.
+    * **2.8** sets the pivot point as your 3D by default. On **2.7**g you can change the pivot point at the bottom of the Viewport, next to *Viewport Shading*.
 
 * **Selecting**
     * **Misc**
