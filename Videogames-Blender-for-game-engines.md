@@ -109,11 +109,17 @@ Transformations work mostly as edit mode (*see below*). **Always apply rotation 
 
 * **Cutting - Adding extra elements**
     * **General**
-        * Subdivide [ W > subdivide]
+        * Subdivide 
+          * 2.7: [ W > subdivide]
+          * 2.8: On the edit menu (top left - on edit mode) click on **Edge** > **Subdivide**.
+            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/ blender2.8-editmenu.png) 
         * Add ring loop [ ctrl + R ]
         * Add face [ F ]
         * Add faces and edges between vertex [ J ]        
-        * Generate center vertex and faces [ alt + P ]
+        * Generate center vertex and faces
+          * 2.7: [ alt + P ]
+          * 2.8: On the edit menu (top left - on edit mode) click on **Face** > **Poke faces**.
+            ![Blender edit menu](https://equilaterus.github.io/wikilaterus/assets/img/blender/ blender2.8-editmenu.png) 
     * **Knife** [ K ]
         * Center [ ctrl ]  
         * Angle constraint [ C ]
