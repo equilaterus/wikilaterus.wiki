@@ -23,6 +23,15 @@ We have a project setup [right here on GitHub](https://github.com/equilaterus/ue
 * Add component **AIPerception**.
 * **More info:** [Official docs](https://docs.unrealengine.com/en-US/Engine/ArtificialIntelligence/AIPerception/index.html)
 
+## Behavior trees
+
+* **Nodes**: [Official reference](https://docs.unrealengine.com/en-US/Engine/ArtificialIntelligence/BehaviorTrees/BehaviorTreeNodeReference/index.html)
+  * **Composite Nodes**: These are the nodes that define the root of a branch and the base rules for how that branch is executed.
+  * **Task Nodes**: These are the leaves of the Behavior Tree, these nodes are the actionable things to do and don't have an output connection.
+  * **Decorator Nodes**: Also known as conditionals. These attach to another node and make decisions on whether or not a branch in the tree, or even a single node, can be executed.
+  * **Service Nodes**: These attach to Composite nodes, and will execute at their defined frequency as long as their branch is being executed. These are often used to make checks and to update the Blackboard. These take the place of traditional Parallel nodes in other Behavior Tree systems.
+
+* **More info:** [Official docs](https://docs.unrealengine.com/en-US/Engine/ArtificialIntelligence/BehaviorTrees/index.html)
 
 
 ### How to do it?
