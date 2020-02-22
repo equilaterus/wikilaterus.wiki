@@ -1,5 +1,3 @@
-> This is a WIP wikilaterus page
-
 ## Static Meshes
 
 ### Naming:
