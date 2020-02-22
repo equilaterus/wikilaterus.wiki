@@ -25,6 +25,8 @@ We have a project setup [right here on GitHub](https://github.com/equilaterus/ue
 
 ## Behavior trees
 
+* [Quick Start Guide](https://docs.unrealengine.com/en-US/Engine/ArtificialIntelligence/BehaviorTrees/BehaviorTreeQuickStart/index.html)
+
 * **Nodes**: [Official reference](https://docs.unrealengine.com/en-US/Engine/ArtificialIntelligence/BehaviorTrees/BehaviorTreeNodeReference/index.html)
   * **Composite Nodes**: These are the nodes that define the root of a branch and the base rules for how that branch is executed.
   * **Task Nodes**: These are the leaves of the Behavior Tree, these nodes are the actionable things to do and don't have an output connection.
