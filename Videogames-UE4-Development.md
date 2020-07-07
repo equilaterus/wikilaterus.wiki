@@ -39,6 +39,26 @@ CompletedQuest.Add // For non dynamic version
 
 ```
 
+### Vector samples
+
+Forward unit vector from a given rotation.
+
+```cpp
+GetComponentRotation().Vector()
+```
+
+Calculate vector of size *MaxDistance* starting at actor/component location on the same rotation as the actor/component.
+
+```cpp
+FVector UClass::GetMaxGrabLocation() const
+{
+        // GetComponentLocation or GetLocation depending if you're on an Actor or Component
+        // same with Rotation
+	return GetComponentLocation() + GetComponentRotation().Vector() * MaxDistance;
+}
+```
+
+
 ### Raytracing samples
 
 **TODO**
