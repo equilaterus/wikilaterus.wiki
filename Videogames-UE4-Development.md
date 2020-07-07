@@ -4,7 +4,8 @@ We have a project setup [right here on GitHub](https://github.com/equilaterus-ga
 
 ## UE4 C++
 
-Crash course: [Converting Blueprints to C++](https://www.unrealengine.com/en-US/onlinelearning-courses/converting-blueprints-to-c)
+Crash course: [Converting Blueprints to C++](https://www.unrealengine.com/en-US/onlinelearning-courses/converting-blueprints-to-c).
+Documentation: [Gameplay Architecture](https://docs.unrealengine.com/en-US/Programming/UnrealArchitecture/Reference/index.html).
 
 * UPROPERTY
 * UFUNCTION
