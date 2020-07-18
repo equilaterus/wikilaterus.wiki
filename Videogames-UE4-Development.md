@@ -33,6 +33,27 @@ Documentation: [Gameplay Architecture](https://docs.unrealengine.com/en-US/Progr
 
 * (*) KismetMath is usually a wrapper to FMath. Review implementation and try to call directly FMath.
 
+### Mapping types
+
+|Blueprint            | C++                        |
+|---------------------|----------------------------|
+|String               |FString                     |
+|Name                 |FName                       |
+|Vector               |FVector                     |
+|Rotator              |FRotator                    |
+|Transform            |FTransform                  |
+|Object               |UObject*                    |
+|Actor                |AActor*                     |
+|ActorComponent       |UActorComponent*            |
+|Float                |float                       |
+|-                    |double                      |
+|Integer              |int32                       |
+|-                    |uint32                      |
+|Integer64            |int64                       |
+|-                    |uint64                      |
+|Bool                 |bool                        |
+
+
 ### Tips
 
 * You can create C++ files either manually or using the UE4 editor, first case requires to regenerate project files (left click on .uproject Generate Visual Studio Project Files).
