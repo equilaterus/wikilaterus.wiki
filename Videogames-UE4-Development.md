@@ -7,15 +7,12 @@ We have a project setup [right here on GitHub](https://github.com/equilaterus-ga
 Crash course: [Converting Blueprints to C++](https://www.unrealengine.com/en-US/onlinelearning-courses/converting-blueprints-to-c).
 Documentation: [Gameplay Architecture](https://docs.unrealengine.com/en-US/Programming/UnrealArchitecture/Reference/index.html).
 
-* UPROPERTY
-* UFUNCTION
+* [UPROPERTY](https://docs.unrealengine.com/en-US/Programming/UnrealArchitecture/Reference/Properties/index.html)
+* [UFUNCTION](https://docs.unrealengine.com/en-US/Programming/UnrealArchitecture/Reference/Functions/index.html)
   * BLUEPRINT PURE / CALLABLE
   * BLUEPRINT IMPLEMENTABLE EVENT
   * BLUEPRINT NATIVE EVENT
-* EVENTS
-* DELEGATES
-  * Dynamic - Not Dynamic
-  * Singlecast - Multicast
+* [DELEGATES](https://docs.unrealengine.com/en-US/Programming/UnrealArchitecture/Delegates/index.html)
 
 ### Common includes
 
@@ -53,6 +50,21 @@ Documentation: [Gameplay Architecture](https://docs.unrealengine.com/en-US/Progr
 |-                    |uint64                      |
 |Bool                 |bool                        |
 
+### Properties Visibility
+
+* Blueprint:
+  * BlueprintReadonly
+  * BlueprintReadWrite
+* Defaults and instance:
+  * VisibleAnywhere
+  * EditAnywhere
+* Only defaults:
+  * VisibleDefaultsOnly
+  * EditDefaultsOnly
+* Only instance:
+  * VisibleInstanceOnly
+  * EditInstanceOnly
+  
 
 ### Tips
 
