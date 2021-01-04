@@ -83,6 +83,26 @@ Documentation: [Gameplay Architecture](https://docs.unrealengine.com/en-US/Progr
 
 To clone your Azure repos with Github Desktop follow [this guide](https://github.com/desktop/desktop/blob/development/docs/integrations/azure-devops.md).
 
+### Struct template
+
+Sample UE4 C++ Struct:
+
+```cpp
+#pragma once
+#include "MyStruct.generated.h"
+
+USTRUCT(BlueprintType)
+struct FMyStruct
+{
+	GENERATED_BODY()
+	
+	UPROPERTY(...)
+        Type Property;	
+
+	FMyStruct();
+};
+```
+
 ### Delegate samples
 
 ```cpp
