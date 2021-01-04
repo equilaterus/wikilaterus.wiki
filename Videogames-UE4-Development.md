@@ -85,9 +85,10 @@ To clone your Azure repos with Github Desktop follow [this guide](https://github
 
 ### Struct template
 
-Sample UE4 C++ Struct:
+Sample UE4 C++ Struct (note F prefix):
 
 ```cpp
+// MyStruct.h
 #pragma once
 #include "MyStruct.generated.h"
 
@@ -96,11 +97,18 @@ struct FMyStruct
 {
 	GENERATED_BODY()
 	
-	UPROPERTY(...)
-        Type Property;	
+	UPROPERTY(BlueprintReadOnly)
+        AActor* Character;	
 
 	FMyStruct();
 };
+
+// MyStruct.cpp
+FMyStruct::FMyStruct()
+{
+	Character = nullptr;
+}
+
 ```
 
 ### Delegate samples
