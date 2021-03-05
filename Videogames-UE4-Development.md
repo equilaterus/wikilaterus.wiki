@@ -111,6 +111,81 @@ FMyStruct::FMyStruct()
 
 ```
 
+### Enum template
+
+Sample UE4 C++ enum.
+
+```cpp
+#pragma once
+#include "Enums.generated.h"
+
+UENUM(BlueprintType)
+enum class EDirection : uint8
+{
+    Left UMETA(DisplayName = "Left"),
+    Right UMETA(DisplayName = "Right"),
+    Front UMETA(DisplayName = "Front"),
+    Back UMETA(DisplayName = "Back")
+};
+
+// You can add more enums here...
+```
+
+### Interfaces
+
+Sample interface:
+
+```cpp
+#pragma once
+
+#include "CoreMinimal.h"
+#include "UObject/Interface.h"
+#include "MyInterface.generated.h"
+
+// This class does not need to be modified.
+UINTERFACE()
+class UMyInterface : public UInterface
+{
+	GENERATED_BODY()
+};
+
+/**
+ * 
+ */
+class YOURPROJECT_API IMyInterface
+{
+	GENERATED_BODY()
+
+public:
+	UFUNCTION(BlueprintNativeEvent)
+	void YourMethod();
+};
+
+```
+
+To use it:
+
+```cpp
+// Class that implements the interface
+UCLASS()
+class YOURPROJECT_API AMyCharacter : public AActor, public IMyInterface
+{
+    GENERATED_BODY()
+public:
+    virtual void YourMethod_Implementation() override;
+}
+
+
+// To use the interface from another function
+if (AnActor->Implements<UMyInterface>())
+{
+    IOHActionEntity::Execute_YourMethod(AnActor);
+}
+````
+
+More info [here](https://docs.unrealengine.com/en-US/ProgrammingAndScripting/GameplayArchitecture/Interfaces/index.html).
+
+
 ### Delegate samples
 
 ```cpp
@@ -131,6 +206,9 @@ CompletedQuest.AddDynamic(this, &Class::FunctionHandler);
 CompletedQuest.Add // For non dynamic version
 
 ```
+
+*NOTE:* Dynamic delegates can be serialized, their functions can be found by name, and they are slower than regular delegates. [More info](https://docs.unrealengine.com/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/Delegates/Dynamic/index.html)
+
 
 ### Vector samples
 
@@ -208,6 +286,28 @@ if(GetWorld()->SweepSingleByObjectType(
 ```
 
 [More info](https://dawnarc.com/2016/10/ue4animation-notifications-animnotify/).
+
+### Anim instance C++
+
+* TODO 3D
+
+* Pixel2d:
+
+```cpp
+UCLASS()
+class YOURPROJECT_API UCharacterAnimInstance : public UPixel2DAnimInstance
+{
+	GENERATED_BODY()
+
+public:
+	UCharacterAnimInstance();
+
+	UPROPERTY(EditDefaultsOnly)
+	float MinWalkSpeed;
+}
+```
+
+
 
 ## UE4 Plugins
 
