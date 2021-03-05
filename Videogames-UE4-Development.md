@@ -289,7 +289,21 @@ if(GetWorld()->SweepSingleByObjectType(
 
 ### Anim instance C++
 
-* TODO 3D
+* UE4 Animation system:
+
+```cpp
+UCLASS()
+class YOURPROJECT_API UCharacterAnimInstance : public UAnimInstance
+{
+	GENERATED_BODY()
+
+public:
+	UCharacterAnimInstance();
+
+	UPROPERTY(EditDefaultsOnly)
+	float MinWalkSpeed;
+}
+```
 
 * Pixel2d:
 
