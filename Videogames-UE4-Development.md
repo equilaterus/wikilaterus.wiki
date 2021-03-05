@@ -152,9 +152,23 @@ FVector UClass::GetMaxGrabLocation() const
 ```
 
 
-### Raytracing samples
+### Linetracing samples
 
-**TODO**
+```cpp
+// Single by channel
+FHitResult HitResult;
+if (GetWorld()->LineTraceSingleByChannel(HitResult, Start, End, ECC_Visibility))
+{
+    // Handle hit!
+}
+
+// Linetrace for ECC_PhysicsBody or ECC_WorldDynamic
+FHitResult OutHit;
+if(GetWorld()->LineTraceSingleByObjectType(
+   OutHit, Start, End, FCollisionObjectQueryParams(ECC_TO_BITFIELD(ECollisionChannel::ECC_PhysicsBody) | ECC_TO_BITFIELD(ECollisionChannel::ECC_WorldDynamic)))) {
+    // Handle hit!
+}
+```
 
 ### Sweep samples
 
@@ -268,7 +282,7 @@ Improved and updated code to seek for a Random Reachable Location in the Navmesh
 
 * [MovementAIController.h](https://gist.github.com/dacanizares/6f47164e3d86d9fd6d19bd129d888695)
 * [MovementAIController.cpp](https://gist.github.com/dacanizares/5db9c59281a9c9049bf819acce7e29bc)
-* Don't forget to add the NavigationSystem module in your {project}.Build.cs. [More info](https://docs.unrealengine.com/en-US/Programming/Modules/Gameplay/index.html): it would be suffice to add "NavigationSystem" string to the PublicDependencyModuleNames.AddRange(...) parameters.
+* Don't forget to add the NavigationSystem and AIModule modules in your {project}.Build.cs. [More info](https://docs.unrealengine.com/en-US/Programming/Modules/Gameplay/index.html): it would be suffice to add "NavigationSystem" and "AIModule" strings to the PublicDependencyModuleNames.AddRange(...) parameters.
 
 
 ## How to do it?
