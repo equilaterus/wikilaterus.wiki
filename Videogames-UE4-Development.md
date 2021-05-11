@@ -321,6 +321,68 @@ public:
 }
 ```
 
+### BoxCollider
+
+```cpp
+// .h
+class CLASS_API AMyClass : public AActor
+{
+....
+protected:
+	UPROPERTY(BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
+	UBoxComponent* BoxCollider;
+public:
+        virtual void BeginPlay() override;
+
+        UFUNCTION()
+        void BeginOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult & SweepResult);
+
+	UFUNCTION()
+        void EndOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
+
+...
+}
+
+// .cpp
+AMyClass::AMyClass()
+{
+	BoxCollision = CreateDefaultSubobject<UBoxComponent>(TEXT("Box Collision"));
+	BoxCollision->SetCollisionProfileName(TEXT("Custom"));
+	// TODO: Set channel (if nedeed): BoxCollision->SetCollisionObjectType(ECC_Visibility);
+        // TODO: Set size:
+	BoxCollision->SetBoxExtent(FVector(10, 10, 10));
+	BoxCollision->SetRelativeTransform(FTransform(FRotator::ZeroRotator, FVector(0, 0, 10), FVector(1, 1, 1)));
+        // TODO: Customize collision config
+	BoxCollision->SetCollisionResponseToAllChannels(ECR_Ignore);
+	BoxCollision->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+	BoxCollision->SetCollisionResponseToChannel(ECC_Pawn, ECR_Overlap);
+	BoxCollision->SetCollisionResponseToChannel(ECC_Visibility, ECR_Overlap);
+	BoxCollision->SetGenerateOverlapEvents(true);
+	BoxCollision->SetupAttachment(RootComponent);
+}
+
+void AMyClass::BeginPlay()
+{
+	Super::BeginPlay();
+
+	BoxCollision->OnComponentBeginOverlap.AddDynamic(this, &AMyClass::BeginOverlapBoxCollider);
+	BoxCollision->OnComponentEndOverlap.AddDynamic(this, &AMyClass::EndOverlapBoxCollider);
+}
+
+void AMyClass::BeginOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor,
+	UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult& SweepResult)
+{
+	// YOUR CODE GOES HERE
+}
+
+void AMyClass::EndOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor,
+	UPrimitiveComponent* OtherComp, int32 OtherBodyIndex)
+{
+	// YOUR CODE GOES HERE
+}
+
+```
+
 ### Billboards (editor icons)
 
 ```cpp
