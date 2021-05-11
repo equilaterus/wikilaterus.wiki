@@ -390,12 +390,11 @@ void AMyClass::EndOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, A
 class CLASS_API AMyClass : public AActor
 {
 ....
-protected:
+private:
 #if WITH_EDITORONLY_DATA
 	/** Editor Billboard */
 	UPROPERTY()
 	UBillboardComponent* BillboardComponent;
-}
 #endif
 ....
 
@@ -411,11 +410,10 @@ AMyClass::AMyClass()
   if (BillboardComponent)
   {
 	BillboardComponent->SetWorldTransform(
-		FTransform(FRotator::ZeroRotator, FVector(0,0,90), FVector::OneVector * 4)
+		FTransform(FRotator::ZeroRotator, FVector::ZeroVector, FVector::OneVector * 4)
 	);
 	BillboardComponent->Sprite = ConstructorHelpers::FObjectFinderOptional<UTexture2D>(TEXT("/PATH/TO-TEXTURE")).Get();
 		BillboardComponent->SetupAttachment(RootComponent);
-	}
   }
   #endif
 }
