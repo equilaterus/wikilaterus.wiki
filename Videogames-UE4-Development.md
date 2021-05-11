@@ -328,10 +328,10 @@ public:
 class CLASS_API AMyClass : public AActor
 {
 ....
-protected:
+private:
 	UPROPERTY(BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
 	UBoxComponent* BoxCollider;
-
+protected:
         virtual void BeginPlay() override;
 public:
         UFUNCTION()
