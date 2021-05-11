@@ -346,27 +346,27 @@ public:
 // .cpp
 AMyClass::AMyClass()
 {
-	BoxCollision = CreateDefaultSubobject<UBoxComponent>(TEXT("Box Collision"));
-	BoxCollision->SetCollisionProfileName(TEXT("Custom"));
+	BoxCollider= CreateDefaultSubobject<UBoxComponent>(TEXT("BoxCollider"));
+	BoxCollider->SetCollisionProfileName(TEXT("Custom"));
 	// TODO: Set channel (if nedeed): BoxCollision->SetCollisionObjectType(ECC_Visibility);
         // TODO: Set size:
-	BoxCollision->SetBoxExtent(FVector(10, 10, 10));
-	BoxCollision->SetRelativeTransform(FTransform(FRotator::ZeroRotator, FVector(0, 0, 10), FVector(1, 1, 1)));
+	BoxCollider->SetBoxExtent(FVector(10, 10, 10));
+	BoxCollider->SetRelativeTransform(FTransform(FRotator::ZeroRotator, FVector(0, 0, 10), FVector(1, 1, 1)));
         // TODO: Customize collision config
-	BoxCollision->SetCollisionResponseToAllChannels(ECR_Ignore);
-	BoxCollision->SetCollisionEnabled(ECollisionEnabled::NoCollision);
-	BoxCollision->SetCollisionResponseToChannel(ECC_Pawn, ECR_Overlap);
-	BoxCollision->SetCollisionResponseToChannel(ECC_Visibility, ECR_Overlap);
-	BoxCollision->SetGenerateOverlapEvents(true);
-	BoxCollision->SetupAttachment(RootComponent);
+	BoxCollider->SetCollisionResponseToAllChannels(ECR_Ignore);
+	BoxCollider->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+	BoxCollider->SetCollisionResponseToChannel(ECC_Pawn, ECR_Overlap);
+	BoxCollider->SetCollisionResponseToChannel(ECC_Visibility, ECR_Overlap);
+	BoxCollider->SetGenerateOverlapEvents(true);
+	BoxCollider->SetupAttachment(RootComponent);
 }
 
 void AMyClass::BeginPlay()
 {
 	Super::BeginPlay();
 
-	BoxCollision->OnComponentBeginOverlap.AddDynamic(this, &AMyClass::BeginOverlapBoxCollider);
-	BoxCollision->OnComponentEndOverlap.AddDynamic(this, &AMyClass::EndOverlapBoxCollider);
+	BoxCollider->OnComponentBeginOverlap.AddDynamic(this, &AMyClass::BeginOverlapBoxCollider);
+	BoxCollider->OnComponentEndOverlap.AddDynamic(this, &AMyClass::EndOverlapBoxCollider);
 }
 
 void AMyClass::BeginOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor,
