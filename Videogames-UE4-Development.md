@@ -331,9 +331,9 @@ class CLASS_API AMyClass : public AActor
 protected:
 	UPROPERTY(BlueprintReadOnly, meta = (AllowPrivateAccess = "true"))
 	UBoxComponent* BoxCollider;
-public:
-        virtual void BeginPlay() override;
 
+        virtual void BeginPlay() override;
+public:
         UFUNCTION()
         void BeginOverlapBoxCollider(UPrimitiveComponent* OverlappedComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult & SweepResult);
 
