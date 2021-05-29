@@ -232,6 +232,8 @@ FVector UClass::GetMaxGrabLocation() const
 
 ### Linetracing samples
 
+Complete custom sample:
+
 ```cpp
 // Single by channel
 FHitResult HitResult;
@@ -248,21 +250,49 @@ if(GetWorld()->LineTraceSingleByObjectType(
 }
 ```
 
+Using Kismet (you can open its implementation to see more samples):
+
+```cpp
+// LineTraceSingle or LineTraceMulti
+if (UKismetSystemLibrary::LineTraceSingle(
+    WorldContextObject, StartLocation, EndLocation,
+    UEngineTypes::ConvertToTraceType(ECC_Visibility), false, TArray<AActor*>(),
+    EDrawDebugTrace::ForOneFrame, OutHitResult, true))
+{
+    // Handle hit(s)!
+}
+```
+
 ### Sweep samples
+
+Complete custom sample:
 
 ```cpp
 // Params with ignore self
 FCollisionQueryParams TraceParams(FName("SphereTrace"), false, GetOwner());
 FHitResult OutHit;
 
-// Sweep for ECC_PhysicsBody or ECC_WorldDynamic
-if(GetWorld()->SweepSingleByObjectType(
-	OutHit, GetComponentLocation(), GetMaxGrabLocation(), FQuat::Identity,
-        FCollisionObjectQueryParams(ECC_TO_BITFIELD(ECollisionChannel::ECC_PhysicsBody) | ECC_TO_BITFIELD(ECollisionChannel::ECC_WorldDynamic)), 
-        FCollisionShape::MakeSphere(GrabRadius), TraceParams)) {
-        // Handle hit!
+// Sweep for ECC_PhysicsBody or ECC_WorldDynamic (SweepSingle or SweepMulti)
+if (GetWorld()->SweepSingleByObjectType(
+    OutHit, GetComponentLocation(), GetMaxGrabLocation(), FQuat::Identity,
+    FCollisionObjectQueryParams(ECC_TO_BITFIELD(ECollisionChannel::ECC_PhysicsBody) | ECC_TO_BITFIELD(ECollisionChannel::ECC_WorldDynamic)), 
+    FCollisionShape::MakeSphere(GrabRadius), TraceParams)) 
+{
+    // Handle hit!
 }
 ```
+
+Using Kismet (you can open its implementation to see more samples):
+
+```cpp
+// SphereTraceSingle or SphereTraceMulti 
+if (UKismetSystemLibrary::SphereTraceMulti(this, CameraComponent->GetComponentLocation(), GetActorLocation(),
+    Radius, UEngineTypes::ConvertToTraceType(ECC_Visibility), false,
+    TArray<AActor*>(), EDrawDebugTrace::ForOneFrame, OutHits, true)
+{
+    // Handle hit(s)!
+}
+````
 
 ### Anim notifiers C++
 
