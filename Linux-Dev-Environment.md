@@ -1,5 +1,3 @@
-# Linux Dev Environment
-
 These instructions may apply to any distribution.
 
 ## Sudo errors
