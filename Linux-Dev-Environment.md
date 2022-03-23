@@ -14,12 +14,23 @@ usermod -aG sudo username
 ### VS Code (VSCodium)
 
 * [Install VSCodium](https://vscodium.com/#install)
+* Set VSCode as default editor. [more info](https://askubuntu.com/questions/648105/how-do-i-setup-microsoft-visual-studio-code-as-a-default-editor#:~:text=Debian%20alternatives%20system&text=Some%20need%20you%20to%20set,to%20the%20nautilus%20context%20menu.)
+
+  ```
+  xdg-mime default code.desktop text/plain
+  ```
 
 ### GitHub Desktop
 
 * [Download](https://github.com/shiftkey/desktop/releases/tag/release-2.9.9-linux2). 
   * Install .deb on Debian / Ubuntu (on Debian right click run with Discover)
   * Use app-image on arch.
+
+* If you're working with Windows users:
+
+   ```
+   git config --global core.autocrlf input
+   ```
 
 ### NodeJS and NPM
 
