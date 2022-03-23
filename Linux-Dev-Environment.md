@@ -75,6 +75,8 @@ Install dotnet sdk and type:
 dotnet tool install --global PowerShell
 ```
 
+>> After that use **pwsh** to start powershell.
+
 For dotnet core 3.1:
 
 ```
