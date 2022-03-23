@@ -67,6 +67,22 @@ To fix certificate error (not thrusting) run:
 dotnet dev-certs https
 ```
 
+### Powershell
+
+Install dotnet sdk and type:
+
+```
+dotnet tool install --global PowerShell
+```
+
+For dotnet core 3.1:
+
+```
+dotnet tool install --global PowerShell --version 7.0.9
+```
+
+For other versions check: [nuget package](https://www.nuget.org/packages/PowerShell/7.0.9)
+
 ### SQL Server with Docker
 
 [Guide](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-ver15&pivots=cs1-bash)
