@@ -14,10 +14,13 @@ usermod -aG sudo username
 ### VS Code (VSCodium)
 
 * [Install VSCodium](https://vscodium.com/#install)
-* Set VSCode as default editor. [more info](https://askubuntu.com/questions/648105/how-do-i-setup-microsoft-visual-studio-code-as-a-default-editor#:~:text=Debian%20alternatives%20system&text=Some%20need%20you%20to%20set,to%20the%20nautilus%20context%20menu.)
+* Set VSCode/Codium as default editor. [more info](https://askubuntu.com/questions/648105/how-do-i-setup-microsoft-visual-studio-code-as-a-default-editor#:~:text=Debian%20alternatives%20system&text=Some%20need%20you%20to%20set,to%20the%20nautilus%20context%20menu.)
 
   ```
-  xdg-mime default code.desktop text/plain
+  xdg-mime default codium.desktop text/plain
+
+  # If you're using code instead of codium
+  xdg-mime default code.desktop text/plain 
   ```
 
 ### GitHub Desktop
