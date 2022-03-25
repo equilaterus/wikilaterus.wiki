@@ -73,11 +73,35 @@ If your project has NPM tasks with msbuild, run *Rider* using a terminal with NP
 * [Instalation Arch](https://wiki.archlinux.org/title/.NET#Installation)
 * Snaps can have problems when running web-apps.
 
+If you have multiple versions of dotnet core, create a file **global.json** in the same location as this readme with the following contents:
+
+```json
+{
+    "sdk": {
+        "version": "3.1.417" 
+    }  
+}
+```
+
+Replace the version with a 3.1.x installed on your machine. To see your SDKs:
+
+```
+dotnet --list-sdks
+```
+
+If you have trouble with [dotnet ef](https://docs.microsoft.com/en-us/ef/core/cli/dotnet) after installing it, use the following command:
+
+```
+export PATH="$PATH:$HOME/.dotnet/tools/"
+```
+
 To fix certificate error (not thrusting) run:
 
 ```
 dotnet dev-certs https
 ```
+
+
 
 ### Powershell
 
@@ -87,7 +111,7 @@ Install dotnet sdk and type:
 dotnet tool install --global PowerShell
 ```
 
->> After that use **pwsh** to start powershell.
+> After that use **pwsh** to start powershell.
 
 For dotnet core 3.1:
 
