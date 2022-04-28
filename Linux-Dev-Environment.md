@@ -197,4 +197,20 @@ Connection string:
 string _connString = "Server=localhost,1433;Database=Master;User Id=SA;Password=testdb123*";
 ```
 
+### Fedora flatpaks
+
+Dropbox:
+
+```
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub com.dropbox.Client
+```
+
+Steam:
+
+```
+sudo dnf install https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+sudo dnf install steam
+```
+
 
