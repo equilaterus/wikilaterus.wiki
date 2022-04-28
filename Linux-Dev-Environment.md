@@ -11,6 +11,30 @@ usermod -aG sudo username
 
 ## Software
 
+### Git
+
+* [Install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+
+### Terminal
+
+1. [Install zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH#how-to-install-zsh-on-many-platforms)
+2. Run command: 
+   ```
+   zsh
+   ```
+3. [Install and run Powerlevel10k](https://github.com/romkatv/powerlevel10k#manual)
+4. Set it as your default shell:
+   ```
+   usermod --shell /usr/bin/zsh root
+   usermod --shell /usr/bin/zsh YOUR_USERNAME
+   ```
+
+To re-run the setup:
+```
+p9k_configure
+```
+
 ### VS Code (VSCodium)
 
 * [Install VSCodium](https://vscodium.com/#install)
