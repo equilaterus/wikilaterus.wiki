@@ -213,4 +213,82 @@ sudo dnf install https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-
 sudo dnf install steam
 ```
 
+Telegram:
 
+```
+sudo dnf install telegram
+```
+
+## Share files with Samba
+
+> This section is a WIP. Tested only on Fedora KDE.
+
+1. Installation:
+
+   ```
+   sudo dnf install samba
+   hostnamectl status
+   # Set the hostname that you prefer 
+   hostnamectl set-hostname 'YOU-HOST-NAME'
+
+   sudo dnf install kdenetwork-filesharing
+   # Create a samba user (not your linux user)
+   # used to auth external users to open shared resources
+   sudo smbpasswd -a USERNAME
+
+   # List users
+   sudo pdbedit -L -v
+
+   # Firewall
+   firewall-cmd --permanent --add-service={samba,samba-client} --zone=home
+   firewall-cmd --reload
+   # Verify Samba is included in your active firewall:
+   firewall-cmd --list-services
+
+   #Enable and start smb and nmb services:
+   systemctl enable smb.service
+   systemctl start smb.service
+
+   #Verify smb service:
+   systemctl status smb.service
+   ```
+
+2. Configure *Usershares*:
+
+   ```
+   mkdir /var/lib/samba/usershares
+   groupadd -r sambashare
+   chown root:sambashare /var/lib/samba/usershares  
+   chmod 1770 /var/lib/samba/usershares
+   ```
+
+   Set the following parameters in the */etc/samba/smb.conf* configuration file:
+
+   ```
+   /etc/samba/smb.conf
+   [global]
+    usershare path = /var/lib/samba/usershares
+    usershare max shares = 100
+    usershare allow guests = yes
+    usershare owner only = yes
+   ```
+
+   Add the user to the sambashare group. Replace USERNAME with the name of your linux user:
+  
+   ```
+   gpasswd sambashare -a USERNAME
+
+   # Reload samba config!
+   smbcontrol all reload-config
+   ```
+
+Now, you can go to Dolphin (KDE file explorer) and left click on a **folder > Properties > Share** and configure the settings to share your folder on the network.
+
+If you want to share paths inside your home directory you must make it accessible for the group others (Everyone).
+
+
+
+
+Links:
+https://fedoramagazine.org/fedora-32-simple-local-file-sharing-with-samba/
+https://wiki.archlinux.org/title/Samba (See advanced configuration)
