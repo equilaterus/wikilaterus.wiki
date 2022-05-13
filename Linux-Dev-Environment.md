@@ -225,7 +225,7 @@ sudo dnf install telegram
 
 1. Installation:
 
-   ```
+   ```bash
    sudo dnf install samba
    hostnamectl status
    # Set the hostname that you prefer 
