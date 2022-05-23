@@ -229,33 +229,70 @@ sudo dnf install telegram
    sudo dnf install samba
    hostnamectl status
    # Set the hostname that you prefer 
-   hostnamectl set-hostname 'YOU-HOST-NAME'
+   sudo hostnamectl set-hostname 'YOU-HOST-NAME'
 
-   sudo dnf install kdenetwork-filesharing
-   # Create a samba user (not your linux user)
+   # Add a password to your user when using samba
    # used to auth external users to open shared resources
+   # USERNAME is your Linux username
    sudo smbpasswd -a USERNAME
 
    # List users
    sudo pdbedit -L -v
 
    # Firewall
-   firewall-cmd --permanent --add-service={samba,samba-client} --zone=home
-   firewall-cmd --reload
+   sudo firewall-cmd --permanent --add-service={samba,samba-client} --zone=home
+   sudo firewall-cmd --reload
    # Verify Samba is included in your active firewall:
-   firewall-cmd --list-services
+   sudo firewall-cmd --list-services
 
    #Enable and start smb and nmb services:
-   systemctl enable smb.service
-   systemctl start smb.service
+   sudo systemctl enable smb.service
+   sudo systemctl start smb.service
 
    #Verify smb service:
-   systemctl status smb.service
+   sudo systemctl status smb.service
+
+   
+   # IF YOU CANT ACCESS YOUR SMB RESOURCES
+   # Open SELinux to see warnings, common fixes:
+
+   # If you want samba to export all ReadOnly
+   setsebool -P samba_export_all_ro 1
+   # If you want samba  to enable home dirs
+   setsebool -P samba_enable_home_dirs 1
+   # If you want samba to export all ReadWrite
+   setsebool -P samba_export_all_rw 1
    ```
 
-2. Configure *Usershares*:
+2. Sample configuration:
+
+```
+[global]
+  workgroup = workgroup
+  usershare allow guests = Yes
+  usershare owner only = No
+  guest ok = No
+  force user = USERNAME ONLY IF YOU HAVE PROBLEMS WITH SOME PATHS
+               https://forums.linuxmint.com/viewtopic.php?t=201079
+
+[memes]
+  comment = memes
+  path = /path/to/memes
+  read only = Yes
+  public = Yes
+  browseable = Yes
+```
+
+Dont forget to start the service: **sudo systemctl start smb.service**
+
+
+### Configure *Usershares* 
+
+OPTIONAL - To use Dolphin to share elements directly. Not working sometimes:
 
    ```
+   sudo dnf install kdenetwork-filesharing
+
    mkdir /var/lib/samba/usershares
    groupadd -r sambashare
    chown root:sambashare /var/lib/samba/usershares  
@@ -285,8 +322,6 @@ sudo dnf install telegram
 Now, you can go to Dolphin (KDE file explorer) and left click on a **folder > Properties > Share** and configure the settings to share your folder on the network.
 
 If you want to share paths inside your home directory you must make it accessible for the group others (Everyone).
-
-
 
 
 Links:
