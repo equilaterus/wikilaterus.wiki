@@ -145,14 +145,16 @@ dotnet dev-certs https
 
 You'll still have to configure trust certificates or access your page as unsecure resource from your web browser. As it is a dev env, you can safely access it as an unsafe site.
 
+**IMPORTANT!**: Before upgrading your system disable source package repo: **packages-microsoft-com-prod** (ADDED WHEN INSTALLING POWERSHELL), otherwise you may need to uninstall all dotnet (*sudo dnf remove 'dotnet*'*) and reinstall it again (after removing the repo). To remove it you can go to **Discover > Settings** and disable the repo.
 
 ### Powershell
 
+* NOT RECOMMENDED as the MSFT repo can cause problem when you update dotnet!
 * [Install Fedora](https://docs.microsoft.com/en-us/powershell/scripting/install/install-fedora?view=powershell-7.2)
 * [Install Debian](https://docs.microsoft.com/en-us/powershell/scripting/install/install-debian?view=powershell-7.2)
 * [Install Arch](https://ephos.github.io/posts/2018-9-17-Pwsh-ArchLinux#arch-linux) *untested*.
 
-If you prefer, you can install it as a dotnet tool (but previous methods are better):
+If you prefer, you can install it as a dotnet tool:
 
 ```
 dotnet tool install --global PowerShell
