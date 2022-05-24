@@ -213,7 +213,7 @@ sensors
 sudo dnf install xsensors
 ```
 
-### Fedora flatpaks
+### Other software
 
 Dropbox:
 
@@ -232,8 +232,9 @@ sudo dnf install steam
 Telegram:
 
 ```
-sudo dnf install telegram
+sudo flatpak install flathub org.telegram.desktop
 ```
+
 
 ## Share files with Samba
 
