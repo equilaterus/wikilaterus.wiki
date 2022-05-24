@@ -199,6 +199,20 @@ Connection string:
 string _connString = "Server=localhost,1433;Database=Master;User Id=SA;Password=testdb123*";
 ```
 
+### Temperature and other sensors
+
+Run the following steps and execute *xsensors*:
+
+```
+sudo dnf install lm_sensors
+sudo sensors-detect
+# Configure
+sensors
+
+# Install GUI app
+sudo dnf install xsensors
+```
+
 ### Fedora flatpaks
 
 Dropbox:
