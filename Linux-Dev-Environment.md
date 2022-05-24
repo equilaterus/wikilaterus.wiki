@@ -147,6 +147,12 @@ You'll still have to configure trust certificates or access your page as unsecur
 
 **IMPORTANT!**: Before upgrading your system disable source package repo: **packages-microsoft-com-prod** (ADDED WHEN INSTALLING POWERSHELL), otherwise you may need to uninstall all dotnet (*sudo dnf remove 'dotnet*'*) and reinstall it again (after removing the repo). To remove it you can go to **Discover > Settings** and disable the repo.
 
+Error **"The configured user limit (128) on the number of inotify instances has been reached."**, increase the instances with the following command:
+
+```
+echo fs.inotify.max_user_instances=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
+```
+
 ### Powershell
 
 * NOT RECOMMENDED as the MSFT repo can cause problem when you update dotnet!
