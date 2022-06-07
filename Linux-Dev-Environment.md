@@ -241,6 +241,12 @@ Telegram:
 sudo flatpak install flathub org.telegram.desktop
 ```
 
+Flatpacks permissions:
+
+```
+flatpak install flathub com.github.tchx84.Flatseal
+```
+
 
 ## Share files with Samba
 
